@@ -1,7 +1,0 @@
-Outcome,Predictor,beta,CI_low,CI_high,p
-Elbow,Pitch velocity,1.298,0.559,2.038,0.001
-Elbow,Cluster 1,-16.343,-24.326,-8.36,0.0
-Elbow,Cluster 2,-10.202,-18.48,-1.924,0.016
-Shoulder,Pitch velocity,1.513,0.822,2.204,0.0
-Shoulder,Cluster 1,-13.977,-21.44,-6.513,0.0
-Shoulder,Cluster 2,-9.896,-17.636,-2.157,0.013
