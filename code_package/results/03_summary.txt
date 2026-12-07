@@ -1,0 +1,67 @@
+Table 1
+               Variable   Mean    SD
+              Age (yrs)  21.36  2.27
+             Height (m)   1.85  0.07
+              Mass (kg)  90.74 10.16
+   Pitch Velocity (mph)  84.74  4.76
+Elbow Varus Moment (Nm) 111.87 19.36
+Shoulder IR Moment (Nm) 106.70 18.53
+
+ANOVA: 71 variables | p<0.05 unadjusted: 47 | BH<0.05: 46 | Bonferroni<0.05: 30
+Levene p<0.05 for 5 variables; Welch p<0.05 among them: 3
+Power: median 0.87; share >=0.80: 56.3%; harmonic n = 31.3
+Smallest eta^2 with >=80% power: 0.096
+
+Table 2
+               Variable        Cluster 0        Cluster 1        Cluster 2      p_unadj  p_Bonferroni  eta2  power
+         Pitch Velocity     86.52 ± 3.50     82.08 ± 5.30     85.54 ± 4.21 8.157511e-05  5.791833e-03 0.176  0.983
+     Elbow Varus Moment   122.25 ± 19.23   100.14 ± 14.71   110.78 ± 15.42 7.432900e-07  5.277359e-05 0.252  0.999
+     Shoulder IR Moment   116.56 ± 18.07    95.87 ± 14.97   105.19 ± 14.68 1.409681e-06  1.000873e-04 0.243  0.999
+        Thorax Transfer   406.25 ± 57.97   312.06 ± 48.88   354.24 ± 35.35 8.123643e-12  5.767787e-10 0.409  1.000
+      Shoulder Transfer   385.03 ± 55.72   294.02 ± 49.74   322.91 ± 37.73 1.091458e-11  7.749349e-10 0.406  1.000
+      Lead Hip Transfer    50.84 ± 21.09    29.63 ± 16.80    73.76 ± 26.99 6.119635e-11  4.344941e-09 0.384  1.000
+         Elbow Transfer   386.75 ± 53.54   303.30 ± 51.77   321.14 ± 40.95 1.389870e-10  9.868075e-09 0.374  1.000
+     Lead GRF Magnitude 2333.11 ± 326.20 1887.17 ± 255.72 1995.19 ± 206.85 6.376915e-10  4.527609e-08 0.354  1.000
+    Lead Knee Extension     10.43 ± 9.28      3.91 ± 7.77    21.70 ± 10.56 6.412136e-10  4.552616e-08 0.354  1.000
+     Torso Rotation MER    102.41 ± 8.85   101.18 ± 10.44    113.99 ± 6.11 6.611284e-07  4.694012e-05 0.254  0.999
+Hip-Shoulder Separation     33.09 ± 5.74     28.26 ± 6.04     36.43 ± 5.40 2.445158e-06  1.736062e-04 0.234  0.998
+
+Tukey HSD, Cluster 0 vs 2 (d > 0 means Cluster 2 higher)
+               variable   mean_c0   mean_c2  tukey_p  cohens_d
+         Pitch Velocity   86.5173   85.5418   0.6658   -0.2591
+     Elbow Varus Moment  122.2507  110.7821   0.0277   -0.6376
+     Shoulder IR Moment  116.5634  105.1910   0.0227   -0.6703
+        Thorax Transfer  406.2481  354.2410   0.0004   -1.0153
+      Shoulder Transfer  385.0276  322.9103   0.0000   -1.2379
+      Lead Hip Transfer   50.8425   73.7613   0.0002    0.9827
+         Elbow Transfer  386.7489  321.1423   0.0000   -1.3252
+     Lead GRF Magnitude 2333.1080 1995.1945   0.0000   -1.1646
+    Lead Knee Extension   10.4279   21.6958   0.0000    1.1557
+     Torso Rotation MER  102.4132  113.9870   0.0000    1.4473
+Hip-Shoulder Separation   33.0852   36.4291   0.0708    0.5946
+
+Table 3
+         Velocity  Elbow_Efficiency  Shoulder_Efficiency  Combined_Efficiency
+cluster                                                                      
+0         86.5173            0.7219               0.7570               0.1869
+1         82.0754            0.8345               0.8732               0.3857
+2         85.5418            0.7863               0.8283               0.2980
+
+Table 4
+ Outcome      Predictor    beta  CI_low  CI_high     p
+   Elbow Pitch velocity   1.298   0.559    2.038 0.001
+   Elbow      Cluster 1 -16.343 -24.326   -8.360 0.000
+   Elbow      Cluster 2 -10.202 -18.480   -1.924 0.016
+Shoulder Pitch velocity   1.513   0.822    2.204 0.000
+Shoulder      Cluster 1 -13.977 -21.440   -6.513 0.000
+Shoulder      Cluster 2  -9.896 -17.636   -2.157 0.013
+
+Table 5
+ Outcome  Cluster 0  Cluster 1  Cluster 2
+   Elbow     119.94     103.60     109.74
+Shoulder     113.87      99.89     103.98
+
+Predictive utility (cluster dummies vs 20 PCs)
+                          outcome  adjR2_cluster  AIC_cluster  adjR2_20PC  AIC_20PC
+               elbow_varus_moment          0.316      842.416       0.699   775.500
+shoulder_internal_rotation_moment          0.347      828.962       0.707   764.115
